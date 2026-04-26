@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Aa logo">
+  <rect width="128" height="128" rx="28" fill="#002fa7" />
+
+  <path d="M24 88h13l6-16h27l6 16h14L64 25H50L24 88Zm24-27 9-24 9 24H48Z" fill="#ffffff" />
+
+  <path d="M91 91c-7 0-13-2-17-7s-7-11-7-18 2-13 7-18 10-7 17-7c5 0 9 1 13 4v-3h12v47h-12v-5c-4 5-8 7-13 7Zm3-12c3 0 6-1 8-4s3-5 3-9-1-7-3-9-5-4-8-4-6 1-9 4-3 5-3 9 1 7 3 9 5 4 9 4Z" fill="#bfe1ff" />
+</svg>
