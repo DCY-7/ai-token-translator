@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>英语学习型翻译设置</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="settings">
+      <h1>英语学习型翻译设置</h1>
+
+      <form id="settings-form">
+        <section class="settings-section">
+          <header>
+            <h2>连接配置</h2>
+            <p>选中文本翻译、查词和中译英都会使用这一组 MiniMax API 配置。</p>
+          </header>
+
+          <label>
+            API Base URL
+            <input
+              id="apiBaseUrl"
+              name="apiBaseUrl"
+              type="url"
+              placeholder="https://api.minimaxi.com/v1"
+              required
+            />
+          </label>
+
+          <label>
+            API Key
+            <input id="apiKey" name="apiKey" type="password" autocomplete="off" required />
+          </label>
+
+          <label>
+            模型档位
+            <select id="model" name="model" required>
+              <option value="MiniMax-M2.7-highspeed">极速：MiniMax-M2.7-highspeed</option>
+              <option value="MiniMax-M2.7">平衡：MiniMax-M2.7</option>
+              <option value="MiniMax-M2.5-highspeed">省 Token：MiniMax-M2.5-highspeed</option>
+              <option value="MiniMax-M2.1-highspeed">更省 Token：MiniMax-M2.1-highspeed</option>
+            </select>
+          </label>
+        </section>
+
+        <section class="settings-section">
+          <header>
+            <h2>选中文本翻译</h2>
+            <p>网页中选中文本后点击“译”按钮时使用。</p>
+          </header>
+
+          <label>
+            选中文本翻译模式
+            <select id="translationMode" name="translationMode" required>
+              <option value="study">英语学习型翻译</option>
+              <option value="fast">快速翻译</option>
+            </select>
+          </label>
+
+          <label>
+            目标语言
+            <input id="targetLanguage" name="targetLanguage" type="text" value="简体中文" required />
+          </label>
+
+          <label>
+            翻译提示词
+            <textarea id="systemPrompt" name="systemPrompt" rows="5"></textarea>
+          </label>
+        </section>
+
+        <section class="settings-section">
+          <header>
+            <h2>插件面板</h2>
+            <p>点击浏览器插件按钮后，可以在“查词”和“中译英”之间切换。两者都会复用连接配置和模型档位，不受“选中文本翻译模式”影响。</p>
+          </header>
+        </section>
+
+        <div class="actions">
+          <button type="submit">保存设置</button>
+          <span id="status" role="status"></span>
+        </div>
+      </form>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>英语学习翻译助手</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="popup-header">
+      <div class="mode-tabs" role="tablist" aria-label="功能模式">
+        <button class="mode-tab active" type="button" data-mode="dictionary">查词</button>
+        <button class="mode-tab" type="button" data-mode="zhToEn">中译英</button>
+      </div>
+      <button id="open-options" class="icon-button" type="button" title="设置" aria-label="设置">
+        ⚙
+      </button>
+    </header>
+
+    <form id="lookup-form" class="lookup-form">
+      <div class="lookup-row">
+        <input
+          id="lookup-input"
+          name="term"
+          type="text"
+          autocomplete="off"
+          placeholder="输入单词或短语"
+          maxlength="120"
+        />
+        <button id="lookup-button" type="submit" title="查询" aria-label="查询">↵</button>
+      </div>
+    </form>
+
+    <section id="status" class="status" role="status"></section>
+    <section id="result" class="result" hidden></section>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
